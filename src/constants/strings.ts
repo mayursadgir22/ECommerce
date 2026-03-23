@@ -1,0 +1,53 @@
+const STRINGS = {
+    app: { name: 'ShopEase' },
+    screens: {
+        products: 'Products',
+        productDetail: 'Product Details',
+        cart: 'Cart',
+        favourites: 'Favourites',
+    },
+    buttons: {
+        addToCart: 'Add to Cart',
+        addToFavourites: 'Add to Favourites',
+        removeFromFavourites: 'Remove from Favourites',
+        readMore: 'Read more',
+        readLess: 'Read less',
+        remove: 'Remove',
+        moveToFavourites: 'Move to Favourites',
+    },
+    labels: {
+        allCategories: 'All',
+        search: 'Search products...',
+        searchFavourites: 'Search favourites...',
+        sortBy: 'Sort By',
+        noProducts: 'No products found',
+        noFavourites: 'No favourites yet',
+        emptyCart: 'Your cart is empty',
+        brand: 'Brand',
+        warranty: 'Warranty',
+        returnPolicy: 'Return Policy',
+        reviews: 'Reviews',
+        outOfStock: 'Out of Stock',
+        discount: 'OFF',
+        totalItems: 'Total Items',
+        totalPrice: 'Total MRP',
+        discountTotal: 'Total Discount',
+        finalPrice: 'Final Price',
+    },
+    sort: {
+        default: 'Default',
+        priceLowHigh: 'Price: Low to High',
+        priceHighLow: 'Price: High to Low',
+        ratingHighLow: 'Rating: High to Low',
+        nameAZ: 'Name: A to Z',
+        nameZA: 'Name: Z to A',
+    },
+    errors: {
+        fetchFailed: 'Failed to fetch products. Please try again.',
+        cartMaxStock: 'Cannot add more. Maximum stock reached.',
+        cartMinOrder: (qty: number): string => `Minimum order quantity is ${qty}.`,
+        generic: 'Something went wrong. Please try again.',
+    },
+} as const;
+
+export default STRINGS;
