@@ -59,10 +59,10 @@ src/
 
 ```bash
 # Clone the repo
-git clone <your-repo-url>
+git clone https://github.com/mayursadgir22/ECommerce.git
 
 # Navigate to project
-cd project-name
+cd ECommerce
 
 # Install dependencies
 npm install
